@@ -45,6 +45,16 @@ const upcomingEvents: Event[] = [
 
 const fall2026Events = [
    {
+     id: "27", 
+     imageSrc: "/static/events/CareerTalkAmazonEngineer.png", 
+     title: "Career Talk Workshop: Amazon Software Engineer", 
+     description: "Join us for a career talk from an Amazon Software Engineer!",
+     date: "4 December", 
+     time: "1:00 pm - 2:00 pm", 
+     location: "Building 61, Room 2419", 
+     rsvpUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc7DoSbqGMCQCJxR8KxA3nCPLUKEjl75mGAYpZIDSC9rS3Wxw/viewform"
+   },
+   {
     id: "26", 
     imageSrc: "/static/events/WebAppProgrammingWorkshop.png", 
     title: "Web App Programming Workshop", 
